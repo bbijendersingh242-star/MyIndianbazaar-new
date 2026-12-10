@@ -1,0 +1,6 @@
+{
+  "name": "Indian Bazaar",
+  "description": "India's Apna Buy & Sell Market — Buy and sell mobiles, electronics, vehicles, furniture, and property locally across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
